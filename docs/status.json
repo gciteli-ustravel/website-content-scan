@@ -1,36 +1,29 @@
 {
-  "last_run_at": "2026-11-07T06:57:27.415976+00:00",
+  "last_run_at": "2026-11-14T07:29:30.036518+00:00",
   "last_run_result": "success",
   "smartsheet_connection_ok": true,
   "last_upload_processed_at": "2026-04-23T16:28:28Z",
   "last_upload_result": "success",
   "message": "Website Content Scan completed.",
-  "updated_at": "2026-11-07T06:57:28.008774+00:00",
+  "updated_at": "2026-11-14T07:29:30.759725+00:00",
   "workflow_version": "Sitemap Automation branch build 2026-04-22",
   "workflow_ref": "main",
-  "workflow_sha": "23cd4ceec3b0256e04bf92a43408c5d83264d609",
+  "workflow_sha": "a5791f5f6e2bd102f4e29fdd583eb5ee7d109875",
   "last_run_summary": {
-    "added": 2,
+    "added": 1,
     "added_pages": [
       {
-        "url": "https://ustravel.org/about-us/board-delegates",
-        "site": "ustravel.org",
-        "page": "/about-us",
-        "sub_page": "/board-delegates",
-        "last_updated": "2026-11-04"
-      },
-      {
-        "url": "https://ustravel.org/about-us/national-council-state-tourism-directors",
-        "site": "ustravel.org",
-        "page": "/about-us",
-        "sub_page": "/national-council-state-tourism-directors",
-        "last_updated": "2026-11-04"
+        "url": "https://ipw.com/webinars",
+        "site": "ipw.com",
+        "page": "/webinars",
+        "sub_page": "",
+        "last_updated": "2026-11-13"
       }
     ],
-    "updated_last_updated": 171,
+    "updated_last_updated": 173,
     "expired": 0,
     "mode": "smartsheet",
-    "sitemap_pages_found": 175,
-    "finished_at": "2026-11-07T06:57:27.415976+00:00"
+    "sitemap_pages_found": 176,
+    "finished_at": "2026-11-14T07:29:30.036518+00:00"
   }
 }
