@@ -1,29 +1,13 @@
 {
   "last_run_at": "2026-12-19T06:00:56.807093+00:00",
-  "last_run_result": "success",
+  "last_run_result": "failure",
   "smartsheet_connection_ok": true,
   "last_upload_processed_at": "2026-04-23T16:28:28Z",
   "last_upload_result": "success",
-  "message": "Website Content Scan completed.",
-  "updated_at": "2026-12-19T06:00:57.586562+00:00",
+  "message": "    root = fetch_xml(sitemap_url)            ^^^^^^^^^^^^^^^^^^^^^^   File \"/home/runner/work/website-content-scan/website-content-scan/scripts/update_scan.py\", line 209, in fetch_xml     response = requests.get(url, timeout=30, headers={\"User-Agent\": \"website-content-scan/1.0\"})                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 87, in get     return request(\"get\", url, params=params, **kwargs)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/api.py\", line 71, in request     return session.request(method=method, url=url, **kwargs)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 651, in request     resp = self.send(prep, **send_kwargs)            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py\", line 784, in send     r = adapter.send(request, **kwargs)         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py\", line 727, in send     raise SSLError(e, request=request) requests.exceptions.SSLError: HTTPSConnectionPool(host= www.esto.ustravel.org , port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLError(1,  [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011) ))) ",
+  "updated_at": "2026-12-26T07:05:02.816807+00:00",
   "workflow_version": "Sitemap Automation branch build 2026-04-22",
   "workflow_ref": "main",
-  "workflow_sha": "4995b6e4c172488a6b7bdf1da04cd8fbdc99ed1f",
-  "last_run_summary": {
-    "added": 1,
-    "added_pages": [
-      {
-        "url": "https://esto.ustravel.org/esto-advisory-group",
-        "site": "esto.ustravel.org",
-        "page": "/esto-advisory-group",
-        "sub_page": "",
-        "last_updated": "2026-12-17"
-      }
-    ],
-    "updated_last_updated": 180,
-    "expired": 0,
-    "mode": "smartsheet",
-    "sitemap_pages_found": 183,
-    "finished_at": "2026-12-19T06:00:56.807093+00:00"
-  }
+  "workflow_sha": "da5d91eccaa88007a9397cd29f936bd26ac8e789",
+  "last_run_summary": null
 }
